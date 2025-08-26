@@ -1,0 +1,298 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Scheherazade New", serif;
+}
+
+
+body{
+    background-color: aliceblue;
+}
+.MyQuizApp{
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    width: 320px;
+    height: 580px;
+    background-color: aliceblue;
+    box-shadow: rgb(0 0 0 / 10%) 0px 10px 50px;
+    transform: translate(-50%, -50%);
+    border-radius: 48px ;
+}
+
+.img img{
+    width: 100%;
+}
+.text1{
+    width: 90%;
+    margin: auto;
+}
+
+.text1 h3{
+    margin-top: 20px;
+}
+
+.MyBtn{
+    width: 60%;
+    margin-top: 12px;
+    margin-left: 190px !important;
+}
+
+.MyBtn button{
+    font-size: 21px;
+    font-weight: 600;
+    background-color: tomato;
+    border: none;
+    outline: none;
+    color: aliceblue;
+    padding: 15px 25px;
+    cursor: pointer;
+    border-radius: 57px 0px 51px 0px;
+    transition: 0.2s ease-in-out;
+}
+
+.MyBtn button:hover{
+    background-color:rgb(0, 183, 255) ;
+
+}
+
+
+.RuleBox.activeInfo{
+    opacity: 1;
+    z-index: 5;
+    pointer-events:auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.RuleBox{
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    width: 320px;
+    height: 580px;
+    box-shadow: rgb(0 0 0 / 10%) 0px 10px 50px;
+    transform: translate(-50%, -50%);
+    border-radius: 48px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.RulesTitle{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 1PX SOLID lightgray;
+    padding: 5px;
+}
+
+ol li{
+    font-size: 17px;
+    font-weight: 500;
+    padding: 10px 25px;
+
+}
+
+.RulesLIst{
+    width: 80%;
+    margin: auto;
+}
+
+.buttons button{
+
+    font-size: 21px;
+    font-weight: 600;
+    background-color: tomato;
+    border: none;
+    outline: none;
+    color: aliceblue;
+    padding: 6px 25px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    margin-top: 24px;
+
+}
+
+.ExitButton{
+    border-radius: 0px 47px 0px 46px;
+}
+
+.ExitButton:hover{
+    background-color: rgb(241, 0, 0);
+}
+
+.ContinueBotton{
+    border-radius: 57px 0px 46px 0px;
+    margin-left: 65px;
+
+}
+
+.ContinueBotton:hover{
+    background-color: rgb(1, 136, 160);
+}
+
+.Question.activeQuiz{
+    opacity: 1;
+    z-index: 5;
+    pointer-events:auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.Question{
+    width: 320px;
+    height: 580px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: aliceblue;
+    box-shadow: rgb(0 0 0 / 10%) 0px 10px 50px;
+    transform: translate(-50%, -50%);
+    border-radius: 48px;
+    opacity: 0;
+    pointer-events: none;
+}
+.QuestionHeader{
+    position: relative;
+    z-index: 2;
+    height: 70px;
+    padding: 0 30px;
+    border-radius: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.QuestionHeader .title{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.TimeCount{
+    color: blue;
+    background: rgb(193, 221, 245);
+    border: 1px solid aliceblue;
+    height: 25px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 120px;
+}
+
+.Secound{
+    font-size: 18px;
+    font-weight: 500;
+    height: 26px;
+    width: 45px;
+    color: aliceblue;
+    border-radius: 5px;
+    line-height: 26px;
+    text-align: center;
+    background: gray;
+    border: 1px solid gray;
+    user-select:none;
+}
+
+
+.time_lines{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    height: 3px;
+    background: blue;
+}
+
+.section{
+    padding: 25px 30px 20px 30px;
+}
+
+.section .text{
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 50px;
+
+}
+
+.MyOptions{
+    padding: 30px 0px;
+    display: block;
+    width: 100%;
+    background-color: rgb(175, 213, 243);
+
+}
+.options{
+    background: aliceblue;
+    border: 1px solid rgb(104, 164, 233);
+    border-radius: 5px;
+    padding: 6px 15px ;
+    font-size: 15px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition:  all 0.3 ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.option:hover{
+    background: rgb(184, 204, 255);
+    color: rgb(98, 0, 255);
+    border: 1px solid rgb(107, 123, 138);
+}
+
+footer{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid lightgray;
+}
+
+.total_que{
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+footer button{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 6px 26px;
+    outline: none;
+    border: none;
+    border-radius: 57px 0px 51px 0px;
+    box-shadow: rgb(0 0 0 / 10%) 0px 10px 50px;
+    background: tomato;
+    cursor:pointer;
+    color: white;
+    transition: all 0.3s ease;
+}
+.nextBtn{
+    margin-top: 70px;
+}
+footer .nextBtn:hover{
+    background-color: rgb(0, 108, 250);
+}
+
+.options.correct{
+    color: rgb(244, 247, 244);
+    background: rgb(17, 140, 248);
+    border: 1px solid wheat;
+}
+
+
+.options.wrong{
+    color: aliceblue;
+    background: red;
+    border: 1px solid wheat;
+}
+
+.options.disabled{
+    pointer-events: none;
+}
+
+.Question header .time_lines{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    height: 3px;
+    background: rgb(99, 99, 252);
+
+}

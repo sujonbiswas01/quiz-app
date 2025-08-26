@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Scheherazade+New:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <title>Quiz App</title>
+</head>
+<body>
+
+    <div class="MyQuizApp">
+        <div class="img">
+            <img src="img/Question.svg" alt="">
+        </div>
+        <div class="text1">
+            <h3>Quiz App With Fixed Time</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae, magnam repellendus ab, incidunt at illum non aut eius sit dolore eaque</p>
+            <h3>Quiz App With Fixed Time</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, cupiditate.</p>
+
+        </div>
+        <div class="MyBtn">
+            <button> start Quiz</button>
+
+        </div>
+
+    </div>
+    
+
+
+
+
+    <div class="RuleBox">
+        <div class="RulesTitle">Some Rules of this Quiz</div>
+        <div class="RulesLIst">
+            <ol>
+                <li>You will have only <span style="color: blue;">15 seconds</span> per each question.</li>
+                <li>Once you select your answer, it can't be undone.</li>
+                <li>You can't select any option once time goes off.</li>
+                <li>You can't exit from the Quiz while you're playing.</li>
+                <li>You'll get points on the basis of your correct answers.</li>
+            </ol>
+        </div>
+        <div class="buttons">
+            <button class="ExitButton">Exit Quix</button>
+            <button class="ContinueBotton"> continue</button>
+
+        </div>
+    </div>
+
+
+
+
+
+    <div class="Question">
+        <header class="QuestionHeader">
+            <div class="title">Start Exam</div>
+            <div class="TimeCount">
+                <div class="TimeLeft">Time Left</div>
+                <div class="Secound"> 15</div>
+
+            </div>
+            <div class="time_lines"></div>
+        </header>
+        
+
+
+        <div class="section">
+            <div class="text">
+                <!-- <span >1. What Does HTML Stand For?</span>-->
+            </div>
+            <div class="MyOptions">
+
+
+            </div>
+
+        </div>
+
+
+        <footer>
+            <div class="total_que">
+                <!-- <p>1 of 5 Question</p> -->
+            </div>
+            <button class="nextBtn">Next Que</button>
+        </footer>
+    </div>
+
+
+    <script src="javascript/app.js"></script>
+    <script src="javascript/question.js"></script>
+</body>
+</html>
